@@ -362,7 +362,7 @@ void mainMenu(){
 
 void subMenu_1(){
 	printf("+------------------------------------------+\n");
-	printf("|  1. Add new developer                    |\n");
+	printf("|  1. Add new developer   test dev                 |\n");
 	printf("|  2. Search developer by ID               |\n");
 	printf("|  3. Search developer by name             |\n");
 	printf("|  4. Update developer salary              |\n");
